@@ -634,7 +634,7 @@ footer{{background:#1a1a1a;padding:40px var(--gutter) 20px}}
     </div>
     <div class="product-cta">
       <a href="/#"kontakts" class="btn-primary">Pieprasīt cenu <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-      <a href="https://wattsan.com/product/{slug}/" target="_blank" class="btn-outline">Skatīt wattsan.com ↗</a>
+      <a href="https://wattsan.com/product/{slug}/" target="_blank" class="btn-outline" rel="nofollow">Skatīt wattsan.com ↗</a>
     </div>
   </div>
 </section>

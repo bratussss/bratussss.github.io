@@ -323,8 +323,8 @@ c = c.replace(
     '<p>Wattsan — professional CNC laser equipment backed by 21 years of experience. Official dealer in Latvia: SIA Bratus.</p>'
 )
 c = c.replace(
-    '<a href="https://wattsan.com/products/fiber-metal-cutters/" target="_blank">Metala cutting</a>',
-    '<a href="https://wattsan.com/products/fiber-metal-cutters/" target="_blank">Metal Cutting</a>'
+    '<a href="https://wattsan.com/products/fiber-metal-cutters/" target="_blank" rel="nofollow">Metala cutting</a>',
+    '<a href="https://wattsan.com/products/fiber-metal-cutters/" target="_blank" rel="nofollow">Metal Cutting</a>'
 )
 c = c.replace('>Par company<', '>About Company<')
 c = c.replace('>Dileris in Latvia<', '>Dealer in Latvia<')
